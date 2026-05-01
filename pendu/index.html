@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Pendu</title>
+</head>
+
+<body>
+    <div id="modal" class="modal_container">
+        <div class="modal-contain">
+            <h2 id="modal-title">Pendu</h2>
+            <p id="modal-text">Trouve le mot avant que le dessin soit complet.</p>
+            <button id="start">Jouer</button>
+        </div>
+    </div>
+
+    <main class="game-shell">
+        <header>
+            <h1>Pendu</h1>
+            <p id="message">Choisis une lettre</p>
+        </header>
+
+        <section class="game-board">
+            <div class="hangman-card">
+                <div class="hangman-drawing" aria-label="Dessin du pendu">
+                    <div class="gallow base"></div>
+                    <div class="gallow pole"></div>
+                    <div class="gallow beam"></div>
+                    <div class="gallow rope"></div>
+                    <div class="man part head"></div>
+                    <div class="man part body"></div>
+                    <div class="man part arm-left"></div>
+                    <div class="man part arm-right"></div>
+                    <div class="man part leg-left"></div>
+                    <div class="man part leg-right"></div>
+                </div>
+                <p id="vies">Erreurs : 0 / 6</p>
+            </div>
+
+            <div class="word-card">
+                <h2 id="mot"></h2>
+                <section id="keyboard" aria-label="Clavier"></section>
+            </div>
+        </section>
+    </main>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
